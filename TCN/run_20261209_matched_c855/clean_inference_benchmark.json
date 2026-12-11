@@ -1,0 +1,52 @@
+{
+  "gpu": "Tesla T4",
+  "trial": {
+    "session": "t15.2023.08.13",
+    "block": 8,
+    "trial": 0
+  },
+  "models": {
+    "Original TCN": {
+      "batch_size": 1,
+      "precision": "float32",
+      "repeats": 30,
+      "input_frames": 910,
+      "signal_seconds": 18.2,
+      "mean_seconds": 0.005194463899958161,
+      "median_seconds": 0.004689864499596297,
+      "p95_seconds": 0.006990457799292924,
+      "peak_allocated_gpu_mib": 79.7705078125,
+      "parameter_count": 14535593,
+      "preload_gpu_mib": 16.25,
+      "inference_gpu_mib": 63.5205078125
+    },
+    "Matched TCN": {
+      "batch_size": 1,
+      "precision": "float32",
+      "repeats": 30,
+      "input_frames": 910,
+      "signal_seconds": 18.2,
+      "mean_seconds": 0.011024123199786118,
+      "median_seconds": 0.010883428500164882,
+      "p95_seconds": 0.014430243649439935,
+      "peak_allocated_gpu_mib": 200.216796875,
+      "parameter_count": 44321531,
+      "preload_gpu_mib": 16.25,
+      "inference_gpu_mib": 183.966796875
+    },
+    "Pretrained GRU": {
+      "batch_size": 1,
+      "precision": "float32",
+      "repeats": 30,
+      "input_frames": 910,
+      "signal_seconds": 18.2,
+      "mean_seconds": 0.040961063866901286,
+      "median_seconds": 0.0407554595003603,
+      "p95_seconds": 0.042262362799647235,
+      "peak_allocated_gpu_mib": 371.09521484375,
+      "parameter_count": 44315177,
+      "preload_gpu_mib": 16.25,
+      "inference_gpu_mib": 354.84521484375
+    }
+  }
+}

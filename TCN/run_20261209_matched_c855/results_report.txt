@@ -1,0 +1,19 @@
+TCN versus released GRU: official validation partition
+Trials: 1426; GPU: Tesla T4
+TCN best training step: 28000 / 30000
+TCN PER: 73.4248%
+Colab GRU PER: 10.1928%
+Austin saved GRU PER (reference): 10.1928%
+TCN parameters: 44,321,531
+GRU parameters: 44,315,177
+TCN median full-trial latency: 0.009694 s
+GRU median full-trial latency: 0.041114 s
+TCN inference GPU peak: 371.4 MiB
+GRU inference GPU peak: 573.5 MiB
+TCN cached replay compute/signal ratio: 0.0599
+TCN replay chunk p95: 5.435 ms; nominal interval 80 ms
+
+Released GRU checkpoint versus newly trained TCN; historical training budgets differ.
+Repeated validation-guided selection; these are validation results, not independent test results.
+Latency benchmark uses one fixed trial; replay samples three trials; no clinical claims.
+GRU cached replay timing not yet implemented; TCN replay alone does not establish a streaming speedup.

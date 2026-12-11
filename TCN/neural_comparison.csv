@@ -1,0 +1,4 @@
+model,validation_trials,phoneme_edits,reference_phonemes,per,parameters,median_inference_ms,inference_gpu_mib,benchmark_source
+Released GRU,1426,4219,41392,0.10192790877464245,44315177,40.7554595003603,354.84521484375,TCN/run_20261209_matched_c855/clean_inference_benchmark.json
+TCN (192 channels),1426,9421,41392,0.22760436799381523,14535593,4.689864499596297,63.5205078125,TCN/run_20261209_matched_c855/clean_inference_benchmark.json
+TCN (855 channels),1426,30392,41392,0.7342481638964051,44321531,10.883428500164882,183.966796875,TCN/run_20261209_matched_c855/clean_inference_benchmark.json

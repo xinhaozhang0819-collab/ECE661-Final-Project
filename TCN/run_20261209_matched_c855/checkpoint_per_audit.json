@@ -1,0 +1,28 @@
+{
+  "step": 21000,
+  "logged_validation_edits": 30546,
+  "logged_validation_reference_phonemes": 41392,
+  "logged_validation_per": 0.7379686896018555,
+  "validation": {
+    "trials": 1426,
+    "edits": 30546,
+    "reference_phonemes": 41392,
+    "predicted_phonemes": 25641,
+    "empty_predictions": 0,
+    "per": 0.7379686896018555,
+    "mean_trial_ctc_loss": 106.05124199641202,
+    "reference_sha256": "aa837fc7bb8b55a8ee3f12b98fa6c10ed7aaa9bd9b24a39695141be18dc32bcc"
+  },
+  "training_sample": {
+    "trials": 192,
+    "edits": 1686,
+    "reference_phonemes": 5171,
+    "predicted_phonemes": 4323,
+    "empty_predictions": 0,
+    "per": 0.3260491200928254,
+    "mean_trial_ctc_loss": 31.206624479633017,
+    "reference_sha256": "8e829b222e80c84a3507b631d7735f1e2182dbe76b9b6d5f8b0751cb07007d42"
+  },
+  "train_sample_seed": 20261209,
+  "method": "One unpadded trial at a time, FP32 eval mode, independent greedy CTC decode and edit distance. Training sample evaluated without augmentation or dropout."
+}

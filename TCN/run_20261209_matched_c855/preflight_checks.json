@@ -1,0 +1,29 @@
+{
+  "causality": {
+    "future_perturbation_max_error": 0.0,
+    "compared_outputs": 33,
+    "cached_stream_matches_full": true,
+    "tested_chunk_frames": [
+      1,
+      4,
+      17,
+      51
+    ],
+    "first_output_available_raw_frame": 21,
+    "preprocessing": "official valid Gaussian smoothing, outputs timestamped at right edge"
+  },
+  "small_batch": {
+    "losses": [
+      284.32275390625,
+      1105.408935546875,
+      76.4002685546875,
+      72.51133728027344,
+      48.794837951660156,
+      60.89519500732422,
+      42.84326934814453,
+      33.43719482421875
+    ],
+    "finite_gradients": true,
+    "loss_decreased": true
+  }
+}

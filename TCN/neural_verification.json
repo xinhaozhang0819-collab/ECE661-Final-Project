@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "verification": "All three PERs independently recomputed from saved logits with greedy CTC decoding and edit distance, plus matching validation IDs and references.",
+  "models": [
+    {
+      "model": "Released GRU",
+      "trials": 1426,
+      "phoneme_edits": 4219,
+      "reference_phonemes": 41392,
+      "per": 0.10192790877464245
+    },
+    {
+      "model": "TCN (192 channels)",
+      "trials": 1426,
+      "phoneme_edits": 9421,
+      "reference_phonemes": 41392,
+      "per": 0.22760436799381523
+    },
+    {
+      "model": "TCN (855 channels)",
+      "trials": 1426,
+      "phoneme_edits": 30392,
+      "reference_phonemes": 41392,
+      "per": 0.7342481638964051
+    }
+  ],
+  "validation_ids_and_references_match": true,
+  "training_trial_counts_match": true,
+  "wider_weights_strict_load_passed": true,
+  "wider_parameter_count": 44321531,
+  "clean_benchmark_arithmetic_checked": true,
+  "timing_measurements_rerun": false,
+  "gpu_inference_rerun": false,
+  "training_sample_audit": "The supplied checkpoint audit reports 1419 edits / 5171 reference phonemes on 192 training trials; this GPU audit was not rerun locally."
+}
