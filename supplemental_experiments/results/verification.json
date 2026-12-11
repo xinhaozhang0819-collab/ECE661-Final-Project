@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "replay_trials_per_model": 30,
+  "replay_repeats": 2,
+  "replay_chunks_total": 28264,
+  "replay_trial_records": 120,
+  "topk_timing_trials": 30,
+  "topk_repeats": 3,
+  "topk_timing_records": 810,
+  "topk_actual_neural_candidates_scored": 2880,
+  "accuracy_evaluation_trials": 1160,
+  "accuracy_rows_recomputed": 9,
+  "all_outputs_inside_project": true
+}

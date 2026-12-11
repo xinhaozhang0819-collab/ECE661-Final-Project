@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checked_after_relocation": true,
+  "language_comparison_rows_recomputed": 9,
+  "supplemental_timing_records_checked": 810,
+  "existing_scoring_tests_passed": 8,
+  "tcn_and_onegram_notebook_root_setup_passed": true,
+  "shell_syntax_passed": true,
+  "models_retrained": false,
+  "wider_tcn_independently_verified": false
+}

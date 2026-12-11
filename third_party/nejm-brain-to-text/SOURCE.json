@@ -1,0 +1,62 @@
+{
+  "repository": "https://github.com/Neuroprosthetics-Lab/nejm-brain-to-text",
+  "commit": "980a5b7e96392210edf976d76bdb5d15d2e0e62b",
+  "scope": "Unmodified subset used by this course project; graph assets included.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 9152,
+      "sha256": "a5b74321669cef21a4868c5f1f5b9039f463322ffbe49bcf43859d956f112cd5"
+    },
+    {
+      "path": "model_training/rnn_model.py",
+      "bytes": 5719,
+      "sha256": "7e6ef5398d12ef24a6cf766c564fac2e4c0f0932008d761da793839389393377"
+    },
+    {
+      "path": "model_training/dataset.py",
+      "bytes": 15031,
+      "sha256": "9b477aa2c15c9d3b2524a696a11689262f6fa9fea7caef74bb8e61617d670cd2"
+    },
+    {
+      "path": "model_training/data_augmentations.py",
+      "bytes": 1708,
+      "sha256": "e8f65a28c25ebdd04ebf7ba738f56d0e830d9486fccf46c7fafe11fc4aa6b20e"
+    },
+    {
+      "path": "model_training/evaluate_model_helpers.py",
+      "bytes": 10931,
+      "sha256": "5a950afe7813407f4d54167a0de64323212ff76f1b1faf2808985c06658f8c94"
+    },
+    {
+      "path": "model_training/rnn_args.yaml",
+      "bytes": 6473,
+      "sha256": "8dd09717f3bb4f967f776143ae2c49680ae949392fa5903a7562097cd8f360ff"
+    },
+    {
+      "path": "data/t15_copyTaskData_description.csv",
+      "bytes": 10331,
+      "sha256": "3af3cd71a4875e19d87b35eb5784dc523cf38238d1942170c8da1a3e479ed5c3"
+    },
+    {
+      "path": "language_model/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "language_model/README.md",
+      "bytes": 3911,
+      "sha256": "df50bbe47f37ee071c3510b8dc2ec688af4a334aefbfe18d786a0bf2c7290d19"
+    },
+    {
+      "path": "language_model/pretrained_language_models/openwebtext_1gram_lm_sil/TLG.fst",
+      "bytes": 13434842,
+      "sha256": "8e3b1f066742cdc418c661f741fae23412a87f4c33bf4c53528464ad41a7e9b0"
+    },
+    {
+      "path": "language_model/pretrained_language_models/openwebtext_1gram_lm_sil/words.txt",
+      "bytes": 1826231,
+      "sha256": "2c898be9d1e5d247d6bd528d786967a61f3ef8d3e5b595ab5c28a36fa57c7109"
+    }
+  ]
+}

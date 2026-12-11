@@ -1,0 +1,75 @@
+{
+  "configuration": {
+    "device": "mps",
+    "precision": "bfloat16",
+    "batch_size": 2,
+    "repeats": 3,
+    "trials": [
+      "t15.2023.08.13/9/6",
+      "t15.2023.08.27/1/22",
+      "t15.2024.07.19/9/17",
+      "t15.2023.08.25/1/6",
+      "t15.2023.10.13/5/14",
+      "t15.2024.06.14/12/14",
+      "t15.2023.08.18/6/22",
+      "t15.2023.09.24/9/9",
+      "t15.2023.11.03/6/7",
+      "t15.2023.12.10/7/10",
+      "t15.2024.05.10/7/6",
+      "t15.2025.03.16/5/0",
+      "t15.2023.08.20/8/19",
+      "t15.2023.10.13/5/1",
+      "t15.2023.12.03/8/8",
+      "t15.2024.03.15/9/23",
+      "t15.2025.01.12/6/13",
+      "t15.2023.09.01/8/14",
+      "t15.2023.10.22/9/16",
+      "t15.2023.12.08/8/18",
+      "t15.2024.03.17/6/18",
+      "t15.2025.03.30/13/17",
+      "t15.2023.10.08/11/0",
+      "t15.2023.12.08/8/23",
+      "t15.2024.07.19/10/20",
+      "t15.2023.08.25/1/13",
+      "t15.2023.12.08/8/16",
+      "t15.2025.03.16/5/1",
+      "t15.2023.12.29/5/14",
+      "t15.2023.09.29/4/1"
+    ],
+    "top_k": [
+      1,
+      5,
+      10
+    ],
+    "candidate_sha256": "2d30af8085fd234144e27e768c6becae78374ea90ecd72e0ea14ce69f22454fc",
+    "model_revisions": {
+      "qwen": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "opt": "a45aa65bbeb77c1558bc99bedc6779195462dab0"
+    },
+    "source_sha256": "05b7893c95ffc37d5c0c75b9779f64c22b46c57f2b11cf74d94a4616cdd758d7",
+    "scorer_sha256": "8bf0d1613f29b2e3671c6e0eae71fb8a3dd6aa673618b536ff45d779a7ff3751"
+  },
+  "provenance": {
+    "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:34:53) [Clang 19.1.7 ]",
+    "torch": "2.14.0",
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_threads": 4,
+    "sources": {
+      "make_figures.py": "3cf30dd19445db04769dcb57eb524b4f1eb49228b91bf348db1d04a36aa561e8",
+      "common.py": "23c020a5dc35d43d4c078c2c19b1d3f68ca467cf7fe1083b6d4adcd73d000dc5",
+      "topk_benchmark.py": "05b7893c95ffc37d5c0c75b9779f64c22b46c57f2b11cf74d94a4616cdd758d7",
+      "replay_benchmark.py": "31651f6896cc298f4c81e9be0a476b132807d9eecafaab0b091b30018a59ca49"
+    }
+  },
+  "sampling": "Length quantiles of max candidate word count; 30 evaluation trials with ten candidates; same trial IDs for all K and methods.",
+  "accuracy_scope": "Recomputed WER on all 1160 evaluation trials from the original BF16 TPU score caches; weights chosen on 266 development trials only.",
+  "timing_scope": "Actual fresh prefix scoring, including tokenization, padding, transfer, forward, score transfer and selection; excludes load and explicit warmup. No upstream neural/candidate generation.",
+  "timing_aggregation": "Median and p95 across per-trial median-of-repeat wall times.",
+  "notes": [
+    "New MPS timings do not replace the historical same-TPU primary comparison.",
+    "The 30-trial timing subset is not a new accuracy test. Accuracy uses all original evaluation trials.",
+    "Sample fresh selections and cached selections are compared to expose backend/precision differences.",
+    "The batch dimension stays padded to the same size for K=1,5,10, matching the original scorer."
+  ]
+}

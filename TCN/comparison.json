@@ -1,0 +1,97 @@
+{
+  "tcn": {
+    "validation": {
+      "trial_count": 1426,
+      "split": "val",
+      "phoneme_edits": 9421,
+      "reference_phonemes": 41392,
+      "device": "cuda",
+      "precision": "float32",
+      "seconds": 18.20711569299965,
+      "ctc_decoding": "collapse consecutive repeats, then remove blank=0",
+      "logit_layout": "raw PyTorch class order; concatenated time rows and offsets",
+      "first_output_available_raw_frame": 21,
+      "output_stride_raw_frames": 4,
+      "per": 0.22760436799381523
+    },
+    "benchmark": {
+      "batch_size": 1,
+      "precision": "float32",
+      "repeats": 30,
+      "input_frames": 910,
+      "signal_seconds": 18.2,
+      "mean_seconds": 0.004510428466649803,
+      "median_seconds": 0.004510053499870992,
+      "p95_seconds": 0.0045882446494942995,
+      "peak_allocated_gpu_mib": 136.24169921875,
+      "parameter_count": 14535593
+    },
+    "replay": {
+      "mode": "cached causal replay of recorded neural signals; no wall-clock sleeping",
+      "trials": 3,
+      "chunk_frames": 4,
+      "nominal_arrival_ms": 80,
+      "mean_compute_to_signal_ratio": 0.04114685080307948,
+      "chunk_p95_ms": 4.703984749630762,
+      "deadline_misses": 0,
+      "chunks": 672,
+      "full_vs_stream_max_error": 0.000732421875
+    },
+    "causality": {
+      "future_perturbation_max_error": 0.0,
+      "compared_outputs": 33,
+      "cached_stream_matches_full": true,
+      "tested_chunk_frames": [
+        1,
+        4,
+        17,
+        51
+      ],
+      "first_output_available_raw_frame": 21,
+      "preprocessing": "official valid Gaussian smoothing, outputs timestamped at right edge"
+    },
+    "best_step": 29000
+  },
+  "gru": {
+    "validation": {
+      "trial_count": 1426,
+      "split": "val",
+      "phoneme_edits": 4219,
+      "reference_phonemes": 41392,
+      "device": "cuda",
+      "precision": "float32",
+      "seconds": 33.013194080000176,
+      "ctc_decoding": "collapse consecutive repeats, then remove blank=0",
+      "logit_layout": "raw PyTorch class order; concatenated time rows and offsets",
+      "first_output_available_raw_frame": 21,
+      "output_stride_raw_frames": 4,
+      "per": 0.10192790877464245
+    },
+    "benchmark": {
+      "batch_size": 1,
+      "precision": "float32",
+      "repeats": 30,
+      "input_frames": 910,
+      "signal_seconds": 18.2,
+      "mean_seconds": 0.04191103296664854,
+      "median_seconds": 0.041912042000149086,
+      "p95_seconds": 0.04251640500006033,
+      "peak_allocated_gpu_mib": 381.25146484375,
+      "parameter_count": 44315177
+    }
+  },
+  "fairness": {
+    "same_validation_trials": true,
+    "same_neural_features": true,
+    "same_valid_smoothing": true,
+    "same_patch_size_and_stride": true,
+    "same_inference_device_and_precision": true,
+    "same_training_budget": false
+  },
+  "limitations": [
+    "Released GRU checkpoint versus newly trained TCN; historical training budgets differ.",
+    "Repeated validation-guided selection; these are validation results, not independent test results.",
+    "Latency benchmark uses one fixed trial; replay samples three trials; no clinical claims.",
+    "GRU cached replay timing not yet implemented; TCN replay alone does not establish a streaming speedup."
+  ]
+}

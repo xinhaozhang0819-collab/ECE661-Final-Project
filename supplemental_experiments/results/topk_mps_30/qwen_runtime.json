@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "load_seconds": 2.5316165829990496,
+  "excluded_warmup_seconds": 1.0376557910003612,
+  "parameter_storage_mib": 942.292724609375,
+  "parameter_count": 494032768,
+  "process_rss_mib": 1589.828125,
+  "mps_driver_sample_mib": 1896.96875,
+  "mps_tensor_sample_mib": 0.000244140625
+}

@@ -1,0 +1,61 @@
+LOCAL PROJECT LAYOUT — updated December 10, 2026
+
+This folder keeps the original 192-channel TCN files directly in TCN/.
+The training code tcn_experiment.py and all existing model outputs are unchanged.
+
+New files:
+- ECE661_TCN_vs_GRU.ipynb: the supplied notebook with project-relative setup.
+  Start the kernel inside the repository; inputs are described in DATA_SETUP.md.
+  Viewing saved notebook outputs does not require rerunning training.
+- verify_saved_per.py: adapted to the local project layout. It reads the GRU
+  outputs from ../onegram_reranking_1426/ and original TCN outputs from here.
+  Run: python verify_saved_per.py
+
+Still needed:
+- run_20261209_matched_c855/ (complete experiment directory), placed here.
+  Include the matching manifest, weights, logits, trial metadata, training
+  records, clean_inference_benchmark.json and checkpoint PER audit files.
+  Until it is supplied, the script verifies the two available models, reports
+  the missing wider-TCN files and exits with status 2 (incomplete).
+
+The supplied GRU handoff ZIP duplicates the existing GRU logits and trial JSON;
+those files are byte-identical and have not been copied again.
+The new three-model benchmark numbers below are reported in the notebook;
+the local clean benchmark and wider-TCN artifacts have not yet been supplied.
+Keep these new baseline-subtracted memory measurements separate from the old
+comparison.json peak-allocation measurements.
+
+--- ORIGINAL TEAMMATE HANDOFF ---
+
+ECE 661 | Neural decoding experiments
+December 10, 2026
+
+Start here
+The notebook opens with the saved results. Cell 4 is the original 192-channel TCN run, cell 5 is the 855-channel run, and cell 6 contains the three-model benchmark and final comparison.
+Colab notebook: https://colab.research.google.com/drive/1yr7gxZii1HNfKgbltn6UyN7V62xo7Pxt
+Paper, Table 1 and Section 5.1: https://www.overleaf.com/project/6b15f6404e11bd4b79cf9e9d
+
+Files by purpose
+• tcn_experiment.py defines the architecture, preprocessing, CTC loss, AdamW training loop, validation and prediction export.
+• run_20261122_t4_v1 holds the 192-channel TCN. Its best validation checkpoint was step 29,000.
+• run_20261209_matched_c855 holds the 855-channel TCN. Its best validation checkpoint was step 28,000.
+• Each run includes run_manifest.json (configuration and split hashes), training_history.json, training_curves.png, tcn_inference_weights.pt, validation_trials_tcn.json and tcn_logits.npz. Use the weights from the same folder as the manifest. best_checkpoint.pt and last_checkpoint.pt include the state used to resume training.
+• validation_trials_tcn.json contains each trial’s ID, reference and predicted phoneme sequence, edit count and offset into tcn_logits.npz. The archive stores concatenated output frames with 41 class scores per frame. The offsets identify the frames for each trial.
+• GRU baseline and data sources contains the released pretrained GRU archive plus Austin’s original validation_trials.json and gru_logits.npz. The GRU outputs inside the two training folders are the Colab reevaluations.
+• In the 855-channel folder, clean_inference_benchmark.json supplies the latency and memory values in Table 1. per_audit_step_28000.json and audit_checkpoint_per.py document the independent check of the saved checkpoint on validation and on a sample of 192 training trials. The earlier per-run comparison.json files use a different memory measurement.
+• verify_saved_per.py recomputes Table 1 accuracy from all three saved logits archives on CPU. From a downloaded copy of this folder, run python verify_saved_per.py in an environment with NumPy.
+
+Table 1 | Shared validation set and T4 inference benchmark
+Model                    Parameters       Phoneme edits / reference sounds    PER       Median ms     GPU MiB
+Pretrained GRU           44,315,177         4,219 / 41,392                     10.19%       40.76        354.8
+192-channel TCN          14,535,593         9,421 / 41,392                     22.76%        4.69         63.5
+855-channel TCN          44,321,531        30,392 / 41,392                     73.42%       10.88        184.0
+
+PER covers 1,426 validation trials. Time is the median of 30 FP32 batch-one inferences on one 18.2-second recording using a Tesla T4. GPU MiB is peak CUDA allocation during inference minus allocation before loading each model. Both TCNs used 8,072 training trials, batch size 16, and a 30,000-step schedule. The GRU used released pretrained weights.
+
+Inputs for running the notebook
+The Colab setup reads two files from My Drive/Dryad – Jul 03, 2025. The handoff links to the existing 11.05 GB recording archive to avoid a duplicate download. Put both archives in the folder selected by DATA_SOURCE in cell 2. The project path in the notebook is My Drive/ECE661_BrainToText_TCN.
+Existing Drive data folder: https://drive.google.com/drive/folders/1O6zYSsB3Bu_TrpzjWZ1XWKH2Xn2w6Nj5
+t15_copyTask_neuralData.zip: https://drive.google.com/file/d/1iOduioz0uFNGAkV3VaRMsEEtZW-7WLka/view?usp=drivesdk
+Public dataset and pretrained GRU (July 2025 version): https://doi.org/10.5061/dryad.dncjsxm85
+Upstream GRU implementation: https://github.com/Neuroprosthetics-Lab/nejm-brain-to-text/tree/980a5b7e96392210edf976d76bdb5d15d2e0e62b

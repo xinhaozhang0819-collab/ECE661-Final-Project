@@ -1,0 +1,11 @@
+{
+  "model": "facebook/opt-6.7b",
+  "revision": "a45aa65bbeb77c1558bc99bedc6779195462dab0",
+  "load_seconds": 11.443919374998586,
+  "excluded_warmup_seconds": 1.136746915999538,
+  "parameter_storage_mib": 12700.03125,
+  "parameter_count": 6658473984,
+  "process_rss_mib": 96.046875,
+  "mps_driver_sample_mib": 13842.6875,
+  "mps_tensor_sample_mib": 12707.765625
+}

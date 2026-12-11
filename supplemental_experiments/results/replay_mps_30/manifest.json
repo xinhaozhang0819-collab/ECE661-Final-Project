@@ -1,0 +1,252 @@
+{
+  "arguments": {
+    "device": "mps",
+    "trials": 30,
+    "repeats": 2,
+    "chunk_frames": 4,
+    "output_dir": "supplemental_experiments/results/replay_mps_30"
+  },
+  "device": "mps",
+  "precision": "float32",
+  "batch_size": 1,
+  "frame_ms": 20,
+  "sampling": "30 deterministic length quantiles by default, including shortest and longest; no accuracy-based selection",
+  "trials": [
+    {
+      "session": "t15.2024.07.19",
+      "block": 9,
+      "trial": 4,
+      "input_frames": 297,
+      "length_group": "short"
+    },
+    {
+      "session": "t15.2023.08.27",
+      "block": 1,
+      "trial": 18,
+      "input_frames": 454,
+      "length_group": "short"
+    },
+    {
+      "session": "t15.2023.10.01",
+      "block": 7,
+      "trial": 16,
+      "input_frames": 506,
+      "length_group": "short"
+    },
+    {
+      "session": "t15.2023.09.03",
+      "block": 8,
+      "trial": 3,
+      "input_frames": 557,
+      "length_group": "short"
+    },
+    {
+      "session": "t15.2023.09.29",
+      "block": 3,
+      "trial": 3,
+      "input_frames": 598,
+      "length_group": "short"
+    },
+    {
+      "session": "t15.2023.08.25",
+      "block": 1,
+      "trial": 16,
+      "input_frames": 621,
+      "length_group": "short"
+    },
+    {
+      "session": "t15.2024.07.28",
+      "block": 6,
+      "trial": 9,
+      "input_frames": 658,
+      "length_group": "short"
+    },
+    {
+      "session": "t15.2023.10.13",
+      "block": 5,
+      "trial": 5,
+      "input_frames": 687,
+      "length_group": "short"
+    },
+    {
+      "session": "t15.2024.06.14",
+      "block": 12,
+      "trial": 2,
+      "input_frames": 713,
+      "length_group": "short"
+    },
+    {
+      "session": "t15.2024.07.28",
+      "block": 7,
+      "trial": 0,
+      "input_frames": 742,
+      "length_group": "short"
+    },
+    {
+      "session": "t15.2023.12.03",
+      "block": 4,
+      "trial": 10,
+      "input_frames": 764,
+      "length_group": "medium"
+    },
+    {
+      "session": "t15.2024.03.17",
+      "block": 7,
+      "trial": 8,
+      "input_frames": 790,
+      "length_group": "medium"
+    },
+    {
+      "session": "t15.2023.10.13",
+      "block": 6,
+      "trial": 10,
+      "input_frames": 822,
+      "length_group": "medium"
+    },
+    {
+      "session": "t15.2025.01.12",
+      "block": 6,
+      "trial": 12,
+      "input_frames": 845,
+      "length_group": "medium"
+    },
+    {
+      "session": "t15.2025.01.12",
+      "block": 6,
+      "trial": 19,
+      "input_frames": 875,
+      "length_group": "medium"
+    },
+    {
+      "session": "t15.2023.12.29",
+      "block": 5,
+      "trial": 5,
+      "input_frames": 904,
+      "length_group": "medium"
+    },
+    {
+      "session": "t15.2023.12.08",
+      "block": 8,
+      "trial": 10,
+      "input_frames": 926,
+      "length_group": "medium"
+    },
+    {
+      "session": "t15.2023.09.01",
+      "block": 9,
+      "trial": 2,
+      "input_frames": 950,
+      "length_group": "medium"
+    },
+    {
+      "session": "t15.2024.06.14",
+      "block": 12,
+      "trial": 8,
+      "input_frames": 970,
+      "length_group": "medium"
+    },
+    {
+      "session": "t15.2023.10.01",
+      "block": 7,
+      "trial": 7,
+      "input_frames": 999,
+      "length_group": "medium"
+    },
+    {
+      "session": "t15.2024.07.28",
+      "block": 6,
+      "trial": 14,
+      "input_frames": 1028,
+      "length_group": "long"
+    },
+    {
+      "session": "t15.2023.12.08",
+      "block": 8,
+      "trial": 12,
+      "input_frames": 1063,
+      "length_group": "long"
+    },
+    {
+      "session": "t15.2023.09.01",
+      "block": 9,
+      "trial": 11,
+      "input_frames": 1100,
+      "length_group": "long"
+    },
+    {
+      "session": "t15.2023.11.03",
+      "block": 5,
+      "trial": 2,
+      "input_frames": 1149,
+      "length_group": "long"
+    },
+    {
+      "session": "t15.2024.03.17",
+      "block": 6,
+      "trial": 2,
+      "input_frames": 1191,
+      "length_group": "long"
+    },
+    {
+      "session": "t15.2024.07.21",
+      "block": 6,
+      "trial": 8,
+      "input_frames": 1262,
+      "length_group": "long"
+    },
+    {
+      "session": "t15.2023.12.10",
+      "block": 7,
+      "trial": 7,
+      "input_frames": 1342,
+      "length_group": "long"
+    },
+    {
+      "session": "t15.2024.03.17",
+      "block": 6,
+      "trial": 11,
+      "input_frames": 1430,
+      "length_group": "long"
+    },
+    {
+      "session": "t15.2023.11.17",
+      "block": 3,
+      "trial": 19,
+      "input_frames": 1585,
+      "length_group": "long"
+    },
+    {
+      "session": "t15.2025.03.30",
+      "block": 13,
+      "trial": 24,
+      "input_frames": 2382,
+      "length_group": "long"
+    }
+  ],
+  "recording_sessions": 20,
+  "length_group_threshold_frames": [
+    759.0,
+    1009.0
+  ],
+  "provenance": {
+    "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:34:53) [Clang 19.1.7 ]",
+    "torch": "2.14.0",
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_threads": 4,
+    "sources": {
+      "common.py": "23c020a5dc35d43d4c078c2c19b1d3f68ca467cf7fe1083b6d4adcd73d000dc5",
+      "topk_benchmark.py": "05b7893c95ffc37d5c0c75b9779f64c22b46c57f2b11cf74d94a4616cdd758d7",
+      "replay_benchmark.py": "31651f6896cc298f4c81e9be0a476b132807d9eecafaab0b091b30018a59ca49"
+    }
+  },
+  "checkpoint_sha256": "ec4751dc76c0cf8ccc648e30b5d53ba9b4325931300cd5327628f13fe3145052",
+  "timing_scope": "raw chunk transfer + valid smoothing + day adaptation + cached neural forward + device synchronization; HDF5 I/O and text decoding excluded",
+  "simulation": "offline recorded-signal replay with logical arrival times; no wall-clock sleeping",
+  "preprocessing_wait_ms": 440,
+  "limitations": [
+    "Neural-stage computational feasibility only; candidate generation and LMs are not included.",
+    "Same validation set as prior experiments; this is not an independent accuracy test.",
+    "MPS counters are samples, not a continuous peak-memory measurement."
+  ]
+}

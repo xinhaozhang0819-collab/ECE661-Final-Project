@@ -1,0 +1,17 @@
+# Install the supported PyTorch build for your CPU/CUDA/MPS environment first.
+# TPU requires its separately matched torch / torch_xla runtime.
+numpy>=1.26
+scipy
+pandas>=2.1
+h5py
+PyYAML
+editdistance
+psutil
+matplotlib>=3.8
+transformers>=4.46,<5
+accelerate>=1.0,<2
+safetensors>=0.4
+nbformat>=5.9
+nbclient
+ipykernel
+ipython>=8
