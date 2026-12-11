@@ -7,5 +7,7 @@
   "tcn_and_onegram_notebook_root_setup_passed": true,
   "shell_syntax_passed": true,
   "models_retrained": false,
-  "wider_tcn_independently_verified": false
+  "wider_tcn_independently_verified": true,
+  "neural_per_models_verified_from_local_logits": 3,
+  "wider_tcn_parameter_count": 44321531
 }

@@ -12,18 +12,18 @@
     },
     {
       "path": "DATA_SETUP.md",
-      "bytes": 5595,
-      "sha256": "042ea7e07822130ca4a3092fe229339389e0589b1160c502ae8bbf0d786a7ceb"
+      "bytes": 6291,
+      "sha256": "5e66f99524bd8c306712d29c7487361cb74aa2ba99df1ad6f9e14abde20df92c"
     },
     {
       "path": "EXTERNAL_ARTIFACTS.json",
-      "bytes": 1060,
-      "sha256": "7bfa63ef0d3fa9c8b729fe01867ed2723410489e616007fb62f07764e2a95f85"
+      "bytes": 2644,
+      "sha256": "b31d3b5c40e99c13ea45b721ccffc84690a50394d2818f07f76559ef77cf47db"
     },
     {
       "path": "LLM_Comparison/group15/llm/README.md",
-      "bytes": 3705,
-      "sha256": "bddfa061d4b6dbd4e18341b9411c030f85283e8f8f94be3c86fff0fa2d6c5440"
+      "bytes": 3716,
+      "sha256": "6c98049bf57f7da3775e38015c603be27ce86aee71e11c5f032ba829eb2639e6"
     },
     {
       "path": "LLM_Comparison/group15/llm/analyze_results.py",
@@ -352,13 +352,13 @@
     },
     {
       "path": "PORTABILITY_CHECK.json",
-      "bytes": 344,
-      "sha256": "2eaef5976ca5809246a67e7091c7bc03cc69bf05fc94d93968310ef974cad32b"
+      "bytes": 437,
+      "sha256": "66e9ea9ceacd4db381faab2e433ef4967ca57881158eb32ffa27c766554d46b6"
     },
     {
       "path": "README.md",
-      "bytes": 5663,
-      "sha256": "54b9fd7d85e55318006140ff57c50100d753e7c95a451c34833c4a3e4fb61748"
+      "bytes": 6199,
+      "sha256": "e8873e5ffa3711b1d959ee0138440a5ca16d5f7087da973c29645b1acf4ef0bf"
     },
     {
       "path": "TCN/ECE661_TCN_vs_GRU.ipynb",
@@ -367,8 +367,8 @@
     },
     {
       "path": "TCN/START_HERE.txt",
-      "bytes": 5261,
-      "sha256": "68c40660b51ac28bfc035354262dd612a1a39391e650ec3bfd0ce666e6f278c7"
+      "bytes": 5322,
+      "sha256": "d29b245822d1ad093a6ab92f58eaa371c7a8eec49e6d67d441c00a0141ebc611"
     },
     {
       "path": "TCN/TRAINING_RUN.txt",
@@ -381,6 +381,16 @@
       "sha256": "8a1595db2018ed376c42c869f938d9c0c204cf6d0d1e7f23763001fe37103ca2"
     },
     {
+      "path": "TCN/neural_comparison.csv",
+      "bytes": 598,
+      "sha256": "3925c3b3061897a53d0dfca34aba20932c3451815c53f0ca5cfc9d88f1edb2e9"
+    },
+    {
+      "path": "TCN/neural_verification.json",
+      "bytes": 1158,
+      "sha256": "d1a458488d2222cd006e52ef1b2d25df02677c40da3e46b41766b9211da85c4e"
+    },
+    {
       "path": "TCN/preflight_checks.json",
       "bytes": 643,
       "sha256": "fda51ad1b15254d113f7ba6f5d6074ced568f9c03a828db3b54e2e7cfd2ec3fc"
@@ -389,6 +399,71 @@
       "path": "TCN/results_report.txt",
       "bytes": 891,
       "sha256": "9bdbe5d859234b6760b743351e3bff13cd4dd61bcaeb20edf53fec3e70c21022"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/audit_checkpoint_per.py",
+      "bytes": 4335,
+      "sha256": "579c18f7017472f8f4ea3b8925ee57315d53d56e83b4b4bc19b3c9c9618bcb3f"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/checkpoint_per_audit.json",
+      "bytes": 1006,
+      "sha256": "283b443e02c9750442c2f611df867ddf31aaca9ccfbb0ad9c5ea26b891feea60"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/clean_inference_benchmark.json",
+      "bytes": 1470,
+      "sha256": "5891ca99268509a97459be420685ea187ea7e46bb7986b24780bdeaa339e4e37"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/comparison.json",
+      "bytes": 3233,
+      "sha256": "05116b41e755585167c73a894b2195d19009d9c9a9c3f5e31e659bbd9f92929d"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/per_audit_step_28000.json",
+      "bytes": 1006,
+      "sha256": "a368086de37f9c96461a9099555c2292a8eb7c4abfc67ef2f1e07b3eac70821a"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/preflight_checks.json",
+      "bytes": 644,
+      "sha256": "1f31eb5e53628c7c6af07cdd252ec75fd921958efca6db76407b2cf61c78b631"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/results_report.txt",
+      "bytes": 891,
+      "sha256": "5770f36dc2277aa974239fec000da3769c6903ad6a1ffb8a4759e222e39f94e2"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/run_manifest.json",
+      "bytes": 1659,
+      "sha256": "7767db9fb1acefbaad3c59286ddfffc5fffaa4a206a1c1fa8caca80b159718b9"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/status.json",
+      "bytes": 115,
+      "sha256": "734ba76fec4cec37bae82b67824d794b6d564045910933ab545d55a106a58fb2"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/training_curves.png",
+      "bytes": 67597,
+      "sha256": "da20c3543c1b0f0e96a4a1c77ddbececa99ea1794b09494bac93f6ced9f51fd5"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/training_history.json",
+      "bytes": 128380,
+      "sha256": "d9d8f78287c0ee3138aaf6788781939b387d6d018d0e93c5023cffd75907750c"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/validation_trials_gru_colab.json",
+      "bytes": 1458842,
+      "sha256": "bf7041fd9981925a7ba0275edfbad9386409d2ff3603b5b42581a6be62e72169"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/validation_trials_tcn.json",
+      "bytes": 1265283,
+      "sha256": "9b18fe5d3d8b2ed6fc0134784aa9081d8e549024d9619fcf17a8f027cf590c26"
     },
     {
       "path": "TCN/run_manifest.json",
@@ -427,8 +502,8 @@
     },
     {
       "path": "TCN/verify_saved_per.py",
-      "bytes": 3541,
-      "sha256": "9ff791f3ac85d4bf0fdd17e5d755702caf546de3af8b217543631359bdef7a34"
+      "bytes": 4952,
+      "sha256": "cafda989df1e255d373da425c207c878d92e5c5be855401d788830320e5aa789"
     },
     {
       "path": "evaluate_gru_validation.py",
@@ -681,14 +756,17 @@
       "sha256": "8b9703952263e312af5c787e369e7dd8a6bfd2c39c25ce0efd7d117f842b90ee"
     }
   ],
-  "file_count_excluding_this_manifest": 136,
-  "total_bytes_excluding_this_manifest": 34411540,
-  "missing_wider_tcn_artifacts": true,
+  "file_count_excluding_this_manifest": 151,
+  "total_bytes_excluding_this_manifest": 37352149,
+  "missing_wider_tcn_artifacts": false,
+  "wider_tcn_small_artifacts_included": true,
+  "wider_tcn_large_artifacts_available_locally_but_excluded": true,
   "excluded": [
     "raw neural recordings",
     "large weights/checkpoints",
     "NPZ logits",
-    "caches/virtual environments",
+    "Python bytecode caches",
+    "runtime caches/virtual environments",
     "credentials/cloud provisioning",
     "maintenance backups",
     "poster/report builds"

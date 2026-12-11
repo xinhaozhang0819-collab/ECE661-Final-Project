@@ -20,8 +20,43 @@
       "bytes": 58163205,
       "sha256": "ec4751dc76c0cf8ccc648e30b5d53ba9b4325931300cd5327628f13fe3145052",
       "source": "existing project / teammate artifact handoff; not part of public Dryad archive"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/last_checkpoint.pt",
+      "included": false,
+      "bytes": 531975851,
+      "sha256": "0e2d755c103faecf89ad3dac32fd8bcfc21586089eca7b50ecdaa0c180ff42ea",
+      "source": "complete teammate-provided run_20261209_matched_c855 handoff"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/tcn_logits.npz",
+      "included": false,
+      "bytes": 49214092,
+      "sha256": "6efe9a7f6fdd712e3aa5dfaf8417b6964a95acdd1651bfc43e1dee19c033c2e5",
+      "source": "complete teammate-provided run_20261209_matched_c855 handoff"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/gru_colab_logits.npz",
+      "included": false,
+      "bytes": 49113340,
+      "sha256": "b7a9f74044705dd1f31e44b1fd89a72cfba0b6a83cf1cdbe223878052bf11c98",
+      "source": "complete teammate-provided run_20261209_matched_c855 handoff"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/best_checkpoint.pt",
+      "included": false,
+      "bytes": 531972651,
+      "sha256": "53919af28beef0476f8985def9b12b0f6063f3e697ca12bf416f79e9a2ac79cc",
+      "source": "complete teammate-provided run_20261209_matched_c855 handoff"
+    },
+    {
+      "path": "TCN/run_20261209_matched_c855/tcn_inference_weights.pt",
+      "included": false,
+      "bytes": 177306181,
+      "sha256": "3081d08836e8fd06a439c4b500b1ae006e7450feacbae779dd4a0095f98cc67e",
+      "source": "complete teammate-provided run_20261209_matched_c855 handoff"
     }
   ],
-  "missing_local_directory": "TCN/run_20261209_matched_c855",
-  "note": "Large raw data and public pretrained checkpoints are also excluded; see DATA_SETUP.md."
+  "note": "Public raw data, large pretrained weights, trained weights/checkpoints and NPZ logits are excluded from the GitHub source bundle; restore from the supplied sources. Small wide-run verification artifacts are included.",
+  "wider_tcn_artifacts_available_locally": true
 }

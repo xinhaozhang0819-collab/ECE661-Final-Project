@@ -64,18 +64,33 @@ TCN/run_20261209_matched_c855/tcn_logits.npz
 TCN/run_20261209_matched_c855/validation_trials_tcn.json
 ```
 
-## Wider TCN availability
+## Wider TCN availability and verification
 
-The supplied notebook contains historical outputs for the 855-channel TCN
-(44,321,531 parameters, reported PER 73.42%). Its complete run directory, including
-`clean_inference_benchmark.json`, was not supplied locally. This upload does not
-claim independent local verification of that run. Obtain the complete matching
-`TCN/run_20261209_matched_c855/` folder before rechecking its PER or new benchmark.
-The original 192-channel run remains the primary existing local TCN export.
+The complete 855-channel experiment has now been imported into the local project.
+The GitHub folder includes its small configuration, validation predictions,
+training history/curve, preflight checks, clean inference benchmark, checkpoint
+PER audits and the project-relative audit script under
+`TCN/run_20261209_matched_c855/`. The larger trained weights, logits and resumable
+checkpoints remain separate; see EXTERNAL_ARTIFACTS.json for byte counts/hashes.
 
-New clean benchmark times/memory shown in the notebook use a different measurement
-run and baseline-subtracted memory. Do not mix them with old `TCN/comparison.json`
-peak allocated GPU memory; both historical records are intentionally preserved.
+All three local saved-logit archives were independently decoded: GRU 10.19%,
+192-channel TCN 22.76%, and 855-channel TCN 73.42% PER, on identical 1,426-trial
+references. The wider weights strictly load into the supplied architecture and
+contain 44,321,531 parameters. Saved GPU timing measurements were checked for
+consistency but not rerun. The training-sample checkpoint audit is a supplied GPU
+run record, not a fresh local GPU evaluation.
+
+From the repository root, without weights or logits:
+
+```bash
+python TCN/verify_saved_per.py --metadata-only
+```
+
+This recomputes edit distances from saved phoneme predictions; it does not verify
+that logits produce those predictions. Restore the NPZ files and omit
+`--metadata-only` for the stronger saved-logit check. `TCN/neural_comparison.csv`
+uses the clean inference benchmark for all three models. Do not mix these
+baseline-subtracted memory measurements with the earlier per-run peak counters.
 
 ## To rerun actual Top-K model timing
 

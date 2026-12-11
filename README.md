@@ -61,7 +61,16 @@ persistent storage guarantee. Set the relevant `ECE_REMOTE_*` directory options
 for your already-running machine. No cloud helper is run by the upload process.
 
 `TCN/ECE661_TCN_vs_GRU.ipynb` now reads the existing flat `TCN/` original run and
-uses `TCN/run_20261209_matched_c855/` for the wider run. Saved notebook outputs are
-historical measurements, not proof that the wider-run files exist locally.
+uses `TCN/run_20261209_matched_c855/` for the wider run. The complete wider run is now imported locally; its small audit/results files
+are included in the GitHub handoff. Large binary artifacts remain external.
 See `DATA_SETUP.md` for excluded datasets, weights and logits. The GitHub upload
 folder is a compact code/results handoff, not a self-contained training dataset.
+
+## Parameter-matched TCN update
+
+`TCN/run_20261209_matched_c855/` adds the 855-channel capacity-matched experiment.
+`TCN/neural_comparison.csv` uses the three-model clean T4 benchmark. All three
+PERs were independently verified from the complete local saved logits. GitHub-only
+users can recompute saved-sequence PER with
+`python TCN/verify_saved_per.py --metadata-only`. See `TCN/neural_verification.json`
+for the verification scope and DATA_SETUP.md for restoring large artifacts.
