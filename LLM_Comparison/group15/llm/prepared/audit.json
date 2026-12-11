@@ -1,0 +1,97 @@
+{
+  "candidate_sha256": "2d30af8085fd234144e27e768c6becae78374ea90ecd72e0ea14ce69f22454fc",
+  "generator": {
+    "generator": "openwebtext_1gram_lm_sil",
+    "decoder": "local beam search on the official TLG graph",
+    "scoring_device": "mps",
+    "requested_nbest": 10,
+    "max_active": 256,
+    "beam": 17.0,
+    "acoustic_scale": 0.325,
+    "blank_penalty": 90.0,
+    "load_seconds": 0.22475966700039862,
+    "trials_tested": 1426,
+    "trials_with_candidates": 1416,
+    "trials_with_multiple_candidates": 1416,
+    "max_sampled_mps_driver_mib": 42.6875
+  },
+  "subsets": {
+    "all": {
+      "trials": 1426,
+      "reference_words": 9445,
+      "no_neural_word_edits": 4076,
+      "no_neural_wer": 0.4315510852302806,
+      "oracle_word_edits": 2886,
+      "oracle_wer": 0.30555849655902595,
+      "empty_lists": 10,
+      "all_baseline_scores_tied": 421,
+      "candidate_count_histogram": {
+        "0": 10,
+        "3": 1,
+        "6": 2,
+        "7": 1,
+        "8": 4,
+        "9": 1,
+        "10": 1407
+      }
+    },
+    "development": {
+      "trials": 266,
+      "reference_words": 1760,
+      "no_neural_word_edits": 716,
+      "no_neural_wer": 0.4068181818181818,
+      "oracle_word_edits": 477,
+      "oracle_wer": 0.27102272727272725,
+      "empty_lists": 1,
+      "all_baseline_scores_tied": 78,
+      "candidate_count_histogram": {
+        "0": 1,
+        "8": 2,
+        "10": 263
+      }
+    },
+    "evaluation": {
+      "trials": 1160,
+      "reference_words": 7685,
+      "no_neural_word_edits": 3360,
+      "no_neural_wer": 0.4372153545868575,
+      "oracle_word_edits": 2409,
+      "oracle_wer": 0.3134677944046845,
+      "empty_lists": 9,
+      "all_baseline_scores_tied": 343,
+      "candidate_count_histogram": {
+        "0": 9,
+        "3": 1,
+        "6": 2,
+        "7": 1,
+        "8": 2,
+        "9": 1,
+        "10": 1144
+      }
+    }
+  },
+  "logit_checks": {
+    "gru": {
+      "shape": [
+        321773,
+        41
+      ],
+      "dtype": "float32",
+      "trial_order_verified": true
+    },
+    "tcn": {
+      "shape": [
+        321773,
+        41
+      ],
+      "dtype": "float32",
+      "trial_order_verified": true
+    }
+  },
+  "missing": [
+    "candidate-generation source",
+    "TCN candidate lists",
+    "OPT neural scores",
+    "Qwen neural scores"
+  ]
+}

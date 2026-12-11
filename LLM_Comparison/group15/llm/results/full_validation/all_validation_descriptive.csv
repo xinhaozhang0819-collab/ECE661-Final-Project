@@ -1,0 +1,4 @@
+method,alpha_development_selected,trials,word_edits,reference_words,wer,oracle_wer,scope
+no_neural,0.0,1426,4076,9445,0.4315510852302806,0.30555849655902595,all official validation including LM development; descriptive only
+qwen,0.3,1426,2973,9445,0.3147697194282689,0.30555849655902595,all official validation including LM development; descriptive only
+opt,0.3,1426,2955,9445,0.31286394917946003,0.30555849655902595,all official validation including LM development; descriptive only

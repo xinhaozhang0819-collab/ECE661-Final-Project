@@ -1,0 +1,203 @@
+{
+  "status": "complete_verified_results_saved_session_stopped",
+  "scored_trials_per_model": 1426,
+  "candidate_scores_per_model": 14133,
+  "development_trials": 266,
+  "evaluation_trials": 1160,
+  "candidate_generator": {
+    "generator": "openwebtext_1gram_lm_sil",
+    "decoder": "local beam search on the official TLG graph",
+    "scoring_device": "mps",
+    "requested_nbest": 10,
+    "max_active": 256,
+    "beam": 17.0,
+    "acoustic_scale": 0.325,
+    "blank_penalty": 90.0,
+    "load_seconds": 0.22475966700039862,
+    "trials_tested": 1426,
+    "trials_with_candidates": 1416,
+    "trials_with_multiple_candidates": 1416,
+    "max_sampled_mps_driver_mib": 42.6875
+  },
+  "primary_top10_evaluation": [
+    {
+      "method": "no_neural",
+      "top_k": 10,
+      "alpha": 0.0,
+      "dev_wer": 0.4068181818181818,
+      "trials": 1160,
+      "word_edits": 3360,
+      "reference_words": 7685,
+      "wer": 0.4372153545868575,
+      "oracle_wer": 0.3134677944046845,
+      "candidate_selection_cpu_ms_p50": 0.00407,
+      "candidate_selection_cpu_ms_p95": 0.00423,
+      "reranking_ms_p50": 0.00407,
+      "reranking_ms_p95": 0.00423,
+      "parameter_storage_mib": 0.0,
+      "device": "cpu",
+      "precision": null
+    },
+    {
+      "method": "qwen",
+      "top_k": 10,
+      "alpha": 0.3,
+      "dev_wer": 0.28125,
+      "trials": 1160,
+      "word_edits": 2478,
+      "reference_words": 7685,
+      "wer": 0.32244632400780743,
+      "oracle_wer": 0.3134677944046845,
+      "candidate_selection_cpu_ms_p50": 0.00386,
+      "candidate_selection_cpu_ms_p95": 0.00399,
+      "reranking_ms_p50": 207.13364799996015,
+      "reranking_ms_p95": 209.6856225502532,
+      "score_all_candidates_ms_p50": 207.12969799996017,
+      "score_all_candidates_ms_p95": 209.6818065502532,
+      "warmup_compile_seconds": 3.6185187829998995,
+      "parameter_storage_mib": 942.292724609375,
+      "device": "xla",
+      "precision": "bfloat16",
+      "cuda_peak_allocated_mib": null,
+      "xla_runtime_peak_used_mib": 1202.0157470703125
+    },
+    {
+      "method": "opt",
+      "top_k": 10,
+      "alpha": 0.3,
+      "dev_wer": 0.2806818181818182,
+      "trials": 1160,
+      "word_edits": 2461,
+      "reference_words": 7685,
+      "wer": 0.32023422251138584,
+      "oracle_wer": 0.3134677944046845,
+      "candidate_selection_cpu_ms_p50": 0.00394,
+      "candidate_selection_cpu_ms_p95": 0.0040904999999999995,
+      "reranking_ms_p50": 197.54845449996054,
+      "reranking_ms_p95": 199.69141900000804,
+      "score_all_candidates_ms_p50": 197.54452449996052,
+      "score_all_candidates_ms_p95": 199.68742200000804,
+      "warmup_compile_seconds": 4.255109446999995,
+      "parameter_storage_mib": 12700.03125,
+      "device": "xla",
+      "precision": "bfloat16",
+      "cuda_peak_allocated_mib": null,
+      "xla_runtime_peak_used_mib": 13092.865844726562
+    }
+  ],
+  "all_validation_descriptive": [
+    {
+      "method": "no_neural",
+      "alpha_development_selected": 0.0,
+      "trials": 1426,
+      "word_edits": 4076,
+      "reference_words": 9445,
+      "wer": 0.4315510852302806,
+      "oracle_wer": 0.30555849655902595,
+      "scope": "all official validation including LM development; descriptive only"
+    },
+    {
+      "method": "qwen",
+      "alpha_development_selected": 0.3,
+      "trials": 1426,
+      "word_edits": 2973,
+      "reference_words": 9445,
+      "wer": 0.3147697194282689,
+      "oracle_wer": 0.30555849655902595,
+      "scope": "all official validation including LM development; descriptive only"
+    },
+    {
+      "method": "opt",
+      "alpha_development_selected": 0.3,
+      "trials": 1426,
+      "word_edits": 2955,
+      "reference_words": 9445,
+      "wer": 0.31286394917946003,
+      "oracle_wer": 0.30555849655902595,
+      "scope": "all official validation including LM development; descriptive only"
+    }
+  ],
+  "timing_memory": [
+    {
+      "method": "qwen",
+      "trials": 1426,
+      "parameter_count": 494032768,
+      "parameter_storage_mib": 942.292724609375,
+      "total_scoring_seconds_excluding_warmup": 293.22532908800133,
+      "total_warmup_compile_seconds": 3.6185187829998995,
+      "model_load_seconds_all_invocations": 7.673353649999967,
+      "xla_runtime_peak_used_mib": 1202.0157470703125,
+      "maximum_sampled_xla_current_used_mib": 962.8707275390625,
+      "maximum_host_process_peak_rss_mib": 7311.69921875
+    },
+    {
+      "method": "opt",
+      "trials": 1426,
+      "parameter_count": 6658473984,
+      "parameter_storage_mib": 12700.03125,
+      "total_scoring_seconds_excluding_warmup": 279.3127235750015,
+      "total_warmup_compile_seconds": 4.255109446999995,
+      "model_load_seconds_all_invocations": 47.034370110000026,
+      "xla_runtime_peak_used_mib": 13092.865844726562,
+      "maximum_sampled_xla_current_used_mib": 12704.762329101562,
+      "maximum_host_process_peak_rss_mib": 24543.15625
+    }
+  ],
+  "paired_block_bootstrap": {
+    "unit": "session/block",
+    "blocks": 54,
+    "replicates": 2000,
+    "seed": 661,
+    "scope": "Conditional on these validation blocks and fixed development-selected weights; not population/clinical generalization",
+    "qwen_minus_opt_wer": 0.0022121014964215924,
+    "qwen_minus_opt_wer_ci95": [
+      0.0001287825327265582,
+      0.0042645106989791905
+    ],
+    "method_wer_ci95": {
+      "no_neural": [
+        0.40984935727553273,
+        0.4665143237422193
+      ],
+      "qwen": [
+        0.29053383135639227,
+        0.35822271790362803
+      ],
+      "opt": [
+        0.2874773878876883,
+        0.35656783984392515
+      ]
+    }
+  },
+  "same_precision": "bfloat16",
+  "same_batch_size": 2,
+  "same_device": "one v6e-1 TPU",
+  "reservation_hours": 2,
+  "reservation_usd": 2.7,
+  "session": {
+    "id": "84545cc02fef6f01",
+    "name": "ece661-grp-9b49-86dc11ab200a-bad4e5",
+    "zone": "europe-west4-a",
+    "shape": "ct6e-standard-1t",
+    "state": "ended",
+    "deadline": "2026-11-25T03:21:11+00:00",
+    "running_hours": 0.3,
+    "est_cost_usd": 0.405,
+    "ssh": null,
+    "bucket": "gs://ece661-grp-9b49-86dc11ab200a"
+  },
+  "model_revisions": {
+    "qwen": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "opt": "a45aa65bbeb77c1558bc99bedc6779195462dab0"
+  },
+  "limitations": [
+    "Subsets of official validation, already used in neural model selection; not an independent test set.",
+    "Top-K is an accuracy analysis of frozen generator order; all-candidate cache timing does not measure top-K speedups.",
+    "Candidate generation, model loading and compilation are excluded from steady scoring latency.",
+    "Rescoring alpha is selected on development blocks only; no acoustic-scale retuning here.",
+    "No-neural is acoustic + n-gram, not raw phoneme greedy decoding.",
+    "Combined reranking latency adds separately measured host selection to cached tokenization/forward time; selection uses the median of three repeats. This is not an end-to-end replay measurement.",
+    "Only the supplied GRU/1-gram frozen candidates were rescored. TCN candidates and original 5-gram reproduction are outside this run.",
+    "XLA runtime memory peak includes loading/warmup and transient weight placement; parameter storage is separate."
+  ]
+}

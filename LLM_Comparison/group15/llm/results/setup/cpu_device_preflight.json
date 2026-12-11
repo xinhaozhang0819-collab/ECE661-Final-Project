@@ -1,0 +1,24 @@
+{
+  "device": "cpu",
+  "torch": "2.15.0+cpu",
+  "checks": [
+    {
+      "model_type": "opt",
+      "first_forward_seconds": 0.0025043000059667975,
+      "cpu_device_score_max_error": 0.0,
+      "memory": {
+        "process_peak_rss_mib": null
+      }
+    },
+    {
+      "model_type": "qwen2",
+      "first_forward_seconds": 0.006301700006588362,
+      "cpu_device_score_max_error": 0.0,
+      "memory": {
+        "process_peak_rss_mib": null
+      }
+    }
+  ],
+  "passed": true,
+  "scope": "Tiny random architectures only; not trained accuracy or full-model memory validation"
+}

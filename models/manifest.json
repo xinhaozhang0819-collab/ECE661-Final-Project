@@ -1,0 +1,78 @@
+{
+  "qwen": {
+    "model_directory": "models/qwen",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "files": [
+      {
+        "name": "model.safetensors",
+        "bytes": 988097824
+      },
+      {
+        "name": "tokenizer_config.json",
+        "bytes": 7228
+      },
+      {
+        "name": "config.json",
+        "bytes": 681
+      },
+      {
+        "name": "tokenizer.json",
+        "bytes": 7031645
+      },
+      {
+        "name": "generation_config.json",
+        "bytes": 138
+      },
+      {
+        "name": "merges.txt",
+        "bytes": 1671839
+      },
+      {
+        "name": "vocab.json",
+        "bytes": 2776833
+      }
+    ]
+  },
+  "opt": {
+    "model_directory": "models/opt",
+    "revision": "a45aa65bbeb77c1558bc99bedc6779195462dab0",
+    "files": [
+      {
+        "name": "tokenizer_config.json",
+        "bytes": 685
+      },
+      {
+        "name": "special_tokens_map.json",
+        "bytes": 441
+      },
+      {
+        "name": "config.json",
+        "bytes": 651
+      },
+      {
+        "name": "pytorch_model-00001-of-00002.bin",
+        "bytes": 9960750957
+      },
+      {
+        "name": "generation_config.json",
+        "bytes": 137
+      },
+      {
+        "name": "merges.txt",
+        "bytes": 456318
+      },
+      {
+        "name": "pytorch_model-00002-of-00002.bin",
+        "bytes": 3356360185
+      },
+      {
+        "name": "vocab.json",
+        "bytes": 898822
+      },
+      {
+        "name": "pytorch_model.bin.index.json",
+        "bytes": 41937
+      }
+    ]
+  }
+}

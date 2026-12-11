@@ -1,0 +1,37 @@
+{
+  "started_utc": "2026-11-25T01:22:28.809311+00:00",
+  "state": "complete",
+  "max_seconds": 6000,
+  "source_sha256": "8bf0d1613f29b2e3671c6e0eae71fb8a3dd6aa673618b536ff45d779a7ff3751",
+  "candidate_sha256": "2d30af8085fd234144e27e768c6becae78374ea90ecd72e0ea14ce69f22454fc",
+  "split_sha256": "24adc56bedbc77509fe7be189df7560954eef0116126dd359cf49fb4469940a9",
+  "stages": [
+    {
+      "stage": "device_preflight",
+      "return_code": 0,
+      "wall_seconds": 10.010271066000001,
+      "finished_utc": "2026-11-25T01:22:47.044592+00:00"
+    },
+    {
+      "stage": "opt",
+      "return_code": 0,
+      "wall_seconds": 346.41372584199996,
+      "finished_utc": "2026-11-25T01:28:48.816586+00:00"
+    },
+    {
+      "stage": "qwen",
+      "return_code": 0,
+      "wall_seconds": 316.85196250799993,
+      "finished_utc": "2026-11-25T01:34:31.482590+00:00"
+    },
+    {
+      "stage": "analysis",
+      "return_code": 0,
+      "wall_seconds": 5.005371954999987,
+      "finished_utc": "2026-11-25T01:35:04.296567+00:00"
+    }
+  ],
+  "current_stage": "analysis",
+  "completed_utc": "2026-11-25T01:35:25.388788+00:00",
+  "elapsed_seconds": 776.579583809
+}

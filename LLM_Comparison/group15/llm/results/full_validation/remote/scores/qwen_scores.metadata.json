@@ -1,0 +1,49 @@
+{
+  "signature": "4fff21359b03036008e2f4cdcb557ee793abfd22c0c9465f881908a029a88172",
+  "configuration": {
+    "candidate_sha256": "2d30af8085fd234144e27e768c6becae78374ea90ecd72e0ea14ce69f22454fc",
+    "method": "qwen",
+    "model": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "device_type": "xla",
+    "precision": "bfloat16",
+    "batch_size": 2,
+    "buckets": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "warmups": 2,
+    "text_case": "lowercase",
+    "start_token": "BOS with EOS fallback",
+    "append_eos": false,
+    "torch": "2.8.0+cpu",
+    "transformers": "4.57.6",
+    "implementation_sha256": "8bf0d1613f29b2e3671c6e0eae71fb8a3dd6aa673618b536ff45d779a7ff3751",
+    "runtime_topology": {
+      "PJRT_DEVICE": "TPU",
+      "TPU_SKIP_MDS_QUERY": "1",
+      "TPU_ACCELERATOR_TYPE": "v6e-1",
+      "TPU_VISIBLE_CHIPS": "0",
+      "TPU_PROCESS_BOUNDS": "1,1,1",
+      "TPU_CHIPS_PER_PROCESS_BOUNDS": "1,1,1",
+      "CLOUD_TPU_TASK_ID": "0",
+      "TPU_WORKER_HOSTNAMES": "localhost"
+    }
+  },
+  "resolved_model_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "python": "3.10.12",
+  "parameter_count": 494032768,
+  "parameter_storage_mib": 942.292724609375,
+  "hardware": "xla:0",
+  "expected_trials": 1426,
+  "device_placement": {
+    "parameters_before_placement": 494032768,
+    "parameters_after_move_before_retying": 630167424,
+    "parameters_after_placement": 494032768,
+    "input_output_tied_before": true,
+    "input_output_tied_after": true
+  },
+  "memory_note": "CUDA peak resets before scoring. XLA peak_bytes_used, when available, is the runtime process high-water mark including load/warmup; other device values are samples. RSS is host memory."
+}

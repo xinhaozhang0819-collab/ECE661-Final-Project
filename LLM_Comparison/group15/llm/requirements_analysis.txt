@@ -1,0 +1,6 @@
+# Local notebook/figure regeneration; no model weights or cloud key required.
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+nbformat>=5.9
+ipython>=8

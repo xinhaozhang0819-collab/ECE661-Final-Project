@@ -1,0 +1,27 @@
+{
+  "artifacts": [
+    {
+      "path": "onegram_reranking_1426/gru_logits.npz",
+      "included": false,
+      "bytes": 49117989,
+      "sha256": "d4bb397a712e99e8d26b4995a11bd7841f29b3a7aa0d0ecc595b9ca0bc4de7f7",
+      "source": "existing official GRU validation export; regenerate with evaluate_gru_validation.py"
+    },
+    {
+      "path": "TCN/tcn_logits.npz",
+      "included": false,
+      "bytes": 48341828,
+      "sha256": "c6635f33f038bcf25357f1826dacc6bcd847eae703f922af887c5586b083b938",
+      "source": "existing project / teammate artifact handoff; not part of public Dryad archive"
+    },
+    {
+      "path": "TCN/tcn_inference_weights.pt",
+      "included": false,
+      "bytes": 58163205,
+      "sha256": "ec4751dc76c0cf8ccc648e30b5d53ba9b4325931300cd5327628f13fe3145052",
+      "source": "existing project / teammate artifact handoff; not part of public Dryad archive"
+    }
+  ],
+  "missing_local_directory": "TCN/run_20261209_matched_c855",
+  "note": "Large raw data and public pretrained checkpoints are also excluded; see DATA_SETUP.md."
+}

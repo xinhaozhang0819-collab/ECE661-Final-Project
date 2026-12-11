@@ -1,0 +1,3 @@
+method,trials,parameter_count,parameter_storage_mib,total_scoring_seconds_excluding_warmup,total_warmup_compile_seconds,model_load_seconds_all_invocations,xla_runtime_peak_used_mib,maximum_sampled_xla_current_used_mib,maximum_host_process_peak_rss_mib
+qwen,1426,494032768,942.292724609375,293.22532908800133,3.6185187829998995,7.673353649999967,1202.0157470703125,962.8707275390625,7311.69921875
+opt,1426,6658473984,12700.03125,279.3127235750015,4.255109446999995,47.034370110000026,13092.865844726562,12704.762329101562,24543.15625

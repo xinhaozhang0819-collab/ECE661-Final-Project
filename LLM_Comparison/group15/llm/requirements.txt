@@ -1,0 +1,8 @@
+# Install the accelerator's supported torch build first. This file leaves it intact.
+transformers>=4.46,<5
+accelerate>=1.0,<2
+safetensors>=0.4
+numpy>=1.26
+
+# TPU: install a matching torch / torch_xla[tpu] pair using the official XLA guide.
+# CUDA: use the machine image's working CUDA PyTorch installation.

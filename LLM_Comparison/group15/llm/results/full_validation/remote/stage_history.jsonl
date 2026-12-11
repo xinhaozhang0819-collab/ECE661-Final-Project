@@ -1,0 +1,4 @@
+{"stage": "device_preflight", "return_code": 0, "wall_seconds": 10.010271066000001, "finished_utc": "2026-11-25T01:22:47.044592+00:00"}
+{"stage": "opt", "return_code": 0, "wall_seconds": 346.41372584199996, "finished_utc": "2026-11-25T01:28:48.816586+00:00"}
+{"stage": "qwen", "return_code": 0, "wall_seconds": 316.85196250799993, "finished_utc": "2026-11-25T01:34:31.482590+00:00"}
+{"stage": "analysis", "return_code": 0, "wall_seconds": 5.005371954999987, "finished_utc": "2026-11-25T01:35:04.296567+00:00"}

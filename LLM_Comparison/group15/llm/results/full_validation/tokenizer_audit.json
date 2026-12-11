@@ -1,0 +1,37 @@
+{
+  "candidate_sha256": "2d30af8085fd234144e27e768c6becae78374ea90ecd72e0ea14ce69f22454fc",
+  "trials": 1426,
+  "candidates": 14133,
+  "models": {
+    "qwen": {
+      "model": "Qwen/Qwen2.5-0.5B",
+      "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "minimum_input_tokens": 2,
+      "maximum_input_tokens": 21,
+      "candidate_bucket_histogram": {
+        "32": 14133,
+        "64": 0,
+        "128": 0,
+        "256": 0
+      },
+      "bos_token_id": null,
+      "eos_token_id": 151643,
+      "pad_token_id": 151643
+    },
+    "opt": {
+      "model": "facebook/opt-6.7b",
+      "revision": "a45aa65bbeb77c1558bc99bedc6779195462dab0",
+      "minimum_input_tokens": 2,
+      "maximum_input_tokens": 20,
+      "candidate_bucket_histogram": {
+        "32": 14133,
+        "64": 0,
+        "128": 0,
+        "256": 0
+      },
+      "bos_token_id": 2,
+      "eos_token_id": 2,
+      "pad_token_id": 1
+    }
+  }
+}

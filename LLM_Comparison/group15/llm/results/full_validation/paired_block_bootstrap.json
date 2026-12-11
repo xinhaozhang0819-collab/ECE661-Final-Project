@@ -1,0 +1,26 @@
+{
+  "unit": "session/block",
+  "blocks": 54,
+  "replicates": 2000,
+  "seed": 661,
+  "scope": "Conditional on these validation blocks and fixed development-selected weights; not population/clinical generalization",
+  "qwen_minus_opt_wer": 0.0022121014964215924,
+  "qwen_minus_opt_wer_ci95": [
+    0.0001287825327265582,
+    0.0042645106989791905
+  ],
+  "method_wer_ci95": {
+    "no_neural": [
+      0.40984935727553273,
+      0.4665143237422193
+    ],
+    "qwen": [
+      0.29053383135639227,
+      0.35822271790362803
+    ],
+    "opt": [
+      0.2874773878876883,
+      0.35656783984392515
+    ]
+  }
+}

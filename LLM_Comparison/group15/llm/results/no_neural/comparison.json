@@ -1,0 +1,78 @@
+{
+  "candidate_sha256": "2d30af8085fd234144e27e768c6becae78374ea90ecd72e0ea14ce69f22454fc",
+  "split_sha256": "24adc56bedbc77509fe7be189df7560954eef0116126dd359cf49fb4469940a9",
+  "rows": [
+    {
+      "method": "no_neural",
+      "top_k": 1,
+      "alpha": 0.0,
+      "dev_wer": 0.4068181818181818,
+      "trials": 1160,
+      "word_edits": 3360,
+      "reference_words": 7685,
+      "wer": 0.4372153545868575,
+      "oracle_wer": 0.4372153545868575
+    },
+    {
+      "method": "no_neural",
+      "top_k": 5,
+      "alpha": 0.0,
+      "dev_wer": 0.4068181818181818,
+      "trials": 1160,
+      "word_edits": 3360,
+      "reference_words": 7685,
+      "wer": 0.4372153545868575,
+      "oracle_wer": 0.3465191932335719
+    },
+    {
+      "method": "no_neural",
+      "top_k": 10,
+      "alpha": 0.0,
+      "dev_wer": 0.4068181818181818,
+      "trials": 1160,
+      "word_edits": 3360,
+      "reference_words": 7685,
+      "wer": 0.4372153545868575,
+      "oracle_wer": 0.3134677944046845
+    }
+  ],
+  "development_alpha_sweeps": {
+    "no_neural/top1": [
+      {
+        "alpha": 0.0,
+        "trials": 266,
+        "word_edits": 716,
+        "reference_words": 1760,
+        "wer": 0.4068181818181818,
+        "oracle_wer": 0.4068181818181818
+      }
+    ],
+    "no_neural/top5": [
+      {
+        "alpha": 0.0,
+        "trials": 266,
+        "word_edits": 716,
+        "reference_words": 1760,
+        "wer": 0.4068181818181818,
+        "oracle_wer": 0.31079545454545454
+      }
+    ],
+    "no_neural/top10": [
+      {
+        "alpha": 0.0,
+        "trials": 266,
+        "word_edits": 716,
+        "reference_words": 1760,
+        "wer": 0.4068181818181818,
+        "oracle_wer": 0.27102272727272725
+      }
+    ]
+  },
+  "limitations": [
+    "Subsets of official validation, already used in neural model selection; not an independent test set.",
+    "Top-K is an accuracy analysis of frozen generator order; all-candidate cache timing does not measure top-K speedups.",
+    "Candidate generation, model loading and compilation are excluded from steady scoring latency.",
+    "Rescoring alpha is selected on development blocks only; no acoustic-scale retuning here.",
+    "No-neural is acoustic + n-gram, not raw phoneme greedy decoding."
+  ]
+}

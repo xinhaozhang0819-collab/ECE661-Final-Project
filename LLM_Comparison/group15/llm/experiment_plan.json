@@ -1,0 +1,80 @@
+{
+  "status": "full_qwen_opt_validation_completed_session_stopped",
+  "source_candidates": "inputs/candidates.json",
+  "methods": {
+    "no_neural": "acoustic + fixed 1-gram",
+    "opt": "facebook/opt-6.7b",
+    "qwen": "Qwen/Qwen2.5-0.5B"
+  },
+  "neural_precision": "bfloat16",
+  "candidate_batch_size": 2,
+  "static_token_buckets": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "smoke_max_trials": 3,
+  "alpha_grid": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "top_k_accuracy": [
+    1,
+    5,
+    10
+  ],
+  "alpha_selection": "development blocks only",
+  "split": "prepared/split.json",
+  "evaluation_caveat": "Existing official validation was already used in neural-model selection; no independent test claim.",
+  "cloud_stages": [
+    "approve short reservation",
+    "confirm runtime",
+    "tiny random TPU preflight",
+    "3-trial pretrained Qwen smoke",
+    "full Qwen scoring",
+    "full OPT scoring",
+    "offline alpha tuning and evaluation",
+    "retrieve results",
+    "stop session"
+  ],
+  "pending": [
+    "candidate-generator source and improvement",
+    "TCN candidates and matched rescoring comparison",
+    "matched GRU cached replay",
+    "lower-K efficiency timing (accuracy comparison completed)"
+  ],
+  "provisioning_automated": false,
+  "approved_smoke": {
+    "session_id": "f60ab9eaef507b62",
+    "shape": "v6e-1",
+    "hours": 1,
+    "maximum_usd": 1.35,
+    "scope": [
+      "device preflight",
+      "three-trial Qwen smoke"
+    ],
+    "automatic_extension": false
+  },
+  "smoke_report": "results/cloud_smoke/report.json",
+  "provider_final_state": "paused",
+  "full_validation_session_id": "84545cc02fef6f01",
+  "full_validation_estimated_hours": 2,
+  "full_validation_reserved_usd": 2.7,
+  "full_validation_model_revisions": {
+    "qwen": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "opt": "a45aa65bbeb77c1558bc99bedc6779195462dab0"
+  },
+  "full_validation_report": "results/full_validation/final_report.json",
+  "full_validation_provider_state": "ended",
+  "full_validation_estimated_compute_cost_usd": 0.405
+}

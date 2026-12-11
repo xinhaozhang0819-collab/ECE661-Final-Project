@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "scored_trials_per_model": 1426,
+  "candidate_scores_per_model": 14133,
+  "development_trials": 266,
+  "evaluation_trials": 1160,
+  "comparison_rows_recomputed": 9,
+  "all_scores_finite": true,
+  "same_precision_batch_candidates_and_source": true,
+  "model_revisions_verified": {
+    "qwen": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "opt": "a45aa65bbeb77c1558bc99bedc6779195462dab0"
+  },
+  "source_sha256": "8bf0d1613f29b2e3671c6e0eae71fb8a3dd6aa673618b536ff45d779a7ff3751",
+  "alpha_selection_recomputed_from_development_only": true
+}
